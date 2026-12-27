@@ -4,6 +4,14 @@
 
 项目使用 Python、tkinter 和 SQLite，主要面向 Windows 桌面场景。所有文档解析、索引和检索均在本地完成，不需要上传制度文件。
 
+## 下载
+
+Windows x64 用户可直接下载可执行文件，无需安装 Python：
+
+**[下载制度索引工具 v1.0.0](https://github.com/star-perx/system_regime_indexing_tool/releases/download/v1.0.0/system_regime_indexing_tool-windows-x64.exe)**
+
+查看[版本说明与历史 Releases](https://github.com/star-perx/system_regime_indexing_tool/releases)。下载后请按照下方“快速开始”准备制度文件。
+
 ## 功能特点
 
 - **PDF 全文检索**：逐页提取文本，显示文件名、页码、命中次数和约 100 字的上下文摘要。
