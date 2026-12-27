@@ -1,0 +1,21 @@
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 打包中间产物（保留 dist 中随项目提供的 exe）
+build/
+
+# 本地制度数据与索引缓存
+玻色制度发布版本-PDF/
+玻色量子制度-研发团队职责梳理-V2.xlsx
+~$*.xlsx
+index_cache/
+**/index_cache/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
